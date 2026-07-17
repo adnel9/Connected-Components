@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated point files (large, reproducible via gene_points.py)
+*.pts
+
+# Benchmark output (intermediate timing data — images already in courbes_*/)
+resultat_test/
+resultat_finaux/
+
+# Report source (PDF is tracked, .Rmd source is not needed)
+*.Rmd
+
+# OS
+.DS_Store
+Thumbs.db
